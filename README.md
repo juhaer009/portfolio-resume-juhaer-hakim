@@ -1,4 +1,4 @@
-# Jensen Omega Portfolio - React Version
+# Juhaer Hakim Portfolio - React Version
 
 A modern React portfolio website converted from HTML using shadcn/ui components and Tailwind CSS.
 
